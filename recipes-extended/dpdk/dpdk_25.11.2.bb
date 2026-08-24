@@ -1,11 +1,10 @@
 include dpdk.inc
 
-SRC_URI = "git://dpdk.org/git/dpdk${STABLE};protocol=https;branch=${BRANCH};tag=v25.11"
 SRC_URI += " file://0001-config-meson-get-cpu_instruction_set-from-meson-opti.patch"
 
 STABLE = "-stable"
 BRANCH = "25.11"
-SRCREV = "ed957165eadbe60a47d5ec223578cdd1c13d0bd9"
+SRCREV = "27757d03e981a1946434e9bf4c9cfb1ab7e03546"
 
 PACKAGES =+ "${PN}-examples ${PN}-tools"
 
